@@ -27,5 +27,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://www.sciencedirect.com/science/article/pii/S2214647417300363/pdf"
 orcid_put_code: 131296616
 ---

@@ -25,5 +25,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://academica-e.unavarra.es/bitstreams/ccce04d2-d667-4a5c-a45c-629d3fd277a8/download"
 orcid_put_code: 103482686
 ---

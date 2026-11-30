@@ -24,5 +24,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "http://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/1691/2224"
 orcid_put_code: 31645415
 ---

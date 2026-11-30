@@ -21,5 +21,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://bird.bcamath.org/bitstream/20.500.11824/1538/1/Manuscript.pdf"
 orcid_put_code: 131296618
 ---

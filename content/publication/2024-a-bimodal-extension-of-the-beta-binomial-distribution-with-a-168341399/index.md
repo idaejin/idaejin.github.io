@@ -22,5 +22,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://www.mdpi.com/2075-1680/13/10/662/pdf?version=1727336256"
 orcid_put_code: 168341399
 ---

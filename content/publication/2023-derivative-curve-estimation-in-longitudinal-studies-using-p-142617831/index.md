@@ -21,5 +21,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://bird.bcamath.org/bitstream/20.500.11824/1699/1/Derivative_curve_estimation_in_longitudinal_studies_using_P_splines.pdf"
 orcid_put_code: 142617831
 ---

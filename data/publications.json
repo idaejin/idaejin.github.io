@@ -4,6 +4,25 @@
   "count": 52,
   "publications": [
     {
+      "put_code": 233120392,
+      "title": "Timing or Aggregation? Weekly Energy Prices and Inflation Nowcasts",
+      "year": "2026",
+      "month": "11",
+      "day": "11",
+      "type": "preprint",
+      "doi": "10.2139/ssrn.7682718",
+      "journal": "SSRN",
+      "url": "https://doi.org/10.2139/ssrn.7682718",
+      "source": "Crossref",
+      "authors": [
+        "admin",
+        "Stephan Stefanov Pentchev"
+      ],
+      "abstract": "Weekly energy prices provide timely information about monthly inflation, but their usefulness need not depend on estimating a separate coefficient for each week. We assess the value of this flexibility for United States Consumer Price Index (CPI) energy inflation using weekly West Texas Intermediate (WTI) crude-oil and retail gasoline prices over 2005-2026. Matched comparisons hold the weekly observations, autoregressive moving-average (ARMA) errors, estimation window, and target history fixed. A separate applied comparison evaluates monthly-average regressors that use every available endpoint. Free coefficients on target-month WTI changes give no reliable accuracy gain over their block mean, although moderate gains remain unresolved. Monthly-average retail gasoline reduces nowcast root mean squared error by 43-60% relative to the ARMA benchmark in the main windows and schemes; adding WTI gives no reliable gain. Free gasoline coefficients improve on matched block means by 14.8% in contemporaneous comparisons but perform worse than the monthly-average regressor. With predictors lagged one month, the matched gain is an imprecise 2.7%; the larger 16.7% gain against the monthly average also changes endpoint coverage. Thus the predictor and the comparison benchmark both matter when assessing weekly flexibility. The retrospective evidence supports monthly averaging as a parsimonious benchmark, with prospective and historical release-time validation still needed.",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
       "doi": "",
       "journal": "arXiv:2608.06290",
       "url": "https://arxiv.org/abs/2608.06290",
@@ -39,25 +58,6 @@
         "Marco Ellero"
       ],
       "abstract": "Mass gatherings at sporting events pose critical risk for crowd safety, especially in venues with limited history of hosting high-demand events or insufficient data to inform evidence-based interventions. Ahead of the UEFA Europa League (UEL) Final 2024–2025, San Mamés Stadium implemented staged access protocols across league matches. These real-world experiences provide a timely case study on crowd management strategies and operational planning in urban environments. This work presents a simulation-based study of the pedestrian ingress dynamics during fan entry to the stadium under high-attendance settings. The agent-based modeling framework integrates a Social Force Model that considers the pedestrian’s limited visual range, queuing behavior, and where path-finding is computed from the numerical solution of the Laplace equation. Using empirical data of the geometrical constraints of the stadium and its surrounding areas and timestamped turnstile access records from pre-final league matches, the model reproduces the pedestrian flow under every access protocol implemented during the tournament. Quantitative analysis of ingress efficiency, access rates, and pedestrian flow patterns reveals specific stadium-adjacent zones susceptible to undesired counterflow and overcrowding. Simulations indicate that the suggested access guidelines can streamline crowd movement and lower density levels by roughly 20%, while delaying individual screening at the fenced security perimeter by 2.5 s can decrease the maximum average local density by nearly 80%. These findings emphasize the role of computational modeling as a decision-support tool, allowing the evaluation of alternative crowd management strategies before their implementation in real-world events.",
-      "url_pdf": "",
-      "url_oa": ""
-    },
-    {
-      "put_code": 233120392,
-      "title": "Timing or Aggregation? Weekly Energy Prices and Inflation Nowcasts",
-      "year": "2026",
-      "month": "01",
-      "day": "01",
-      "type": "preprint",
-      "doi": "10.2139/ssrn.7682718",
-      "journal": "",
-      "url": "https://doi.org/10.2139/ssrn.7682718",
-      "source": "Crossref",
-      "authors": [
-        "admin",
-        "Stephan Stefanov Pentchev"
-      ],
-      "abstract": "Weekly energy prices provide timely information about monthly inflation, but their usefulness need not depend on estimating a separate coefficient for each week. We assess the value of this flexibility for United States Consumer Price Index (CPI) energy inflation using weekly West Texas Intermediate (WTI) crude-oil and retail gasoline prices over 2005-2026. Matched comparisons hold the weekly observations, autoregressive moving-average (ARMA) errors, estimation window, and target history fixed. A separate applied comparison evaluates monthly-average regressors that use every available endpoint. Free coefficients on target-month WTI changes give no reliable accuracy gain over their block mean, although moderate gains remain unresolved. Monthly-average retail gasoline reduces nowcast root mean squared error by 43-60% relative to the ARMA benchmark in the main windows and schemes; adding WTI gives no reliable gain. Free gasoline coefficients improve on matched block means by 14.8% in contemporaneous comparisons but perform worse than the monthly-average regressor. With predictors lagged one month, the matched gain is an imprecise 2.7%; the larger 16.7% gain against the monthly average also changes endpoint coverage. Thus the predictor and the comparison benchmark both matter when assessing weekly flexibility. The retrospective evidence supports monthly averaging as a parsimonious benchmark, with prospective and historical release-time validation still needed.",
       "url_pdf": "",
       "url_oa": ""
     },
@@ -254,7 +254,7 @@
       ],
       "abstract": "In this paper, we propose an alternative distribution to model count data exhibiting uni/bimodality. It arises as a weighted version of the beta-binomial distribution, which is defined by a parametric weight function that admits up to two modes for the resulting probability mass function. Like the baseline beta-binomial distribution, the proposed distribution performs well in modeling overdispersed binomial data. Structural properties of the new distribution are studied. Raw moments are derived, which are used to describe the dispersion behavior relative to the mean and the skewness behavior. Parameter estimation is carried out using the maximum likelihood method. A simulation study is conducted in order to illustrate the behavior of the estimators. Finally, two applications illustrating the usefulness of the proposal are presented.",
       "url_pdf": "https://www.mdpi.com/2075-1680/13/10/662/pdf?version=1727336256",
-      "url_oa": ""
+      "url_oa": "https://www.mdpi.com/2075-1680/13/10/662/pdf?version=1727336256"
     },
     {
       "put_code": 169171764,
@@ -351,7 +351,7 @@
       ],
       "abstract": "OBJECTIVE: To study the suitability of costsensitive ordinal artificial intelligence-machine learning (AIML) strategies in the prognosis of SARS-CoV-2 pneumonia severity. MATERIALS & METHODS: Observational, retrospective, longitudinal, cohort study in 4 hospitals in Spain. Information regarding demographic and clinical status was supplemented by socioeconomic data and air pollution exposures. We proposed AI-ML algorithms for ordinal classification via ordinal decomposition and for cost-sensitive learning via resampling techniques. For performance-based model selection, we defined a custom score including per-class sensitivities and asymmetric misprognosis costs. 260 distinct AI-ML models were evaluated via 10 repetitions of 5×5 nested cross-validation with hyperparameter tuning. Model selection was followed by the calibration of predicted probabilities. Final overall performance was compared against five well-established clinical severity scores and against a 'standard' (non-cost sensitive, non-ordinal) AI-ML baseline. In our best model, we also evaluated its explainability with respect to each of the input variables. RESULTS: The study enrolled n = 1548 patients: 712 experienced low, 238 medium, and 598 high clinical severity. d = 131 variables were collected, becoming d ' = 148 features after categorical encoding. Model selection resulted in our best-performing AI-ML pipeline having: a) no imputation of missing data, b) no feature selection (i.e. using the full set of d ' features), c) 'Ordered Partitions' ordinal decomposition, d) cost-based reimbalance, and e) a Histogram-based Gradient Boosting classifier. This best model (calibrated) obtained a median accuracy of 68.1% [67.3%, 68.8%] (95% confidence interval), a balanced accuracy of 57.0% [55.6%, 57.9%], and an overall area under the curve (AUC) 0.802 [0.795, 0.808]. In our dataset, it outperformed all five clinical severity scores and the 'standard' AI-ML baseline. DISCUSSION & CONCLUSION: We conducted an exhaustive exploration of AI-ML methods designed for both ordinal and cost-sensitive classification, motivated by a real-world application domain (clinical severity prognosis) in which these topics arise naturally. Our model with the best classification performance exploited successfully the ordering information of ground truth classes, coping with imbalance and asymmetric costs. However, these ordinal and cost-sensitive aspects are seldom explored in the literature.",
       "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/1790/1/manuscript-repo.pdf",
-      "url_oa": ""
+      "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/1790/1/manuscript-repo.pdf"
     },
     {
       "put_code": 169172150,
@@ -450,7 +450,7 @@
       ],
       "abstract": "The estimation of curve derivatives is of interest in many disciplines. It allows the extraction of important characteristics to gain insight about the underlying process. In the context of longitudinal data, the derivative allows the description of biological features of the individuals or finding change regions of interest. Although there are several approaches to estimate subject-specific curves and their derivatives, there are still open problems due to the complicated nature of these time course processes. In this article, we illustrate the use of P-spline models to estimate derivatives in the context of longitudinal data. We also propose a new penalty acting at the population and the subject-specific levels to address under-smoothing and boundary problems in derivative estimation. The practical performance of the proposal is evaluated through simulations, and comparisons with an alternative method are reported. Finally, an application to longitudinal height measurements of 125 football players in a youth professional academy is presented, where the goal is to analyse their growth and maturity patterns over time.",
       "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/1699/1/Derivative_curve_estimation_in_longitudinal_studies_using_P_splines.pdf",
-      "url_oa": ""
+      "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/1699/1/Derivative_curve_estimation_in_longitudinal_studies_using_P_splines.pdf"
     },
     {
       "put_code": 133903844,
@@ -549,7 +549,7 @@
       ],
       "abstract": "",
       "url_pdf": "https://academica-e.unavarra.es/bitstreams/ccce04d2-d667-4a5c-a45c-629d3fd277a8/download",
-      "url_oa": ""
+      "url_oa": "https://academica-e.unavarra.es/bitstreams/ccce04d2-d667-4a5c-a45c-629d3fd277a8/download"
     },
     {
       "put_code": 131296618,
@@ -570,7 +570,7 @@
       ],
       "abstract": "",
       "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/1538/1/Manuscript.pdf",
-      "url_oa": ""
+      "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/1538/1/Manuscript.pdf"
     },
     {
       "put_code": 123934342,
@@ -597,7 +597,7 @@
       ],
       "abstract": "Growth and maturation are potential risk factors for soccer injuries. This research sought to describe how peak height velocity (PHV) affects overall and specific injury burden in circa- and post-PHV elite academy soccer players. Injuries and growth data collected from 2000 to 2020 were studied retrospectively. Longitudinal height records for 124 players were fitted with the Super-Imposition by Translation and Rotation model to calculate PHV (cm/year) and age at PHV. Players were classified according to PHV percentile (fast:≥75th; average: 25–75th; slow:≤25th) and maturity status (circa- or post-PHV). Overall and specific injury burden (days lost/player-season) and rate ratios for comparisons between groups were calculated based on zero-inflated negative binomial models. Confidence intervals were calculated at the 95% confidence level (CI) and the significance level was set at<0.05. In circa-PHV, players with fast PHV had 2.6 (CI: 1.4–4.8)- and 3.3 (CI:1.3–6.7)-times higher overall burden and 2.9 (CI:1.1–7.1)- and 4.1 (CI: 1.4–15.2)-times higher for growth-related injury burden compared to players with average and slow PHV, respectively. Regular monitoring of growth seems important to detect players at higher risk for being disrupted by growth-related injuries.",
       "url_pdf": "https://addi.ehu.eus/bitstream/10810/78237/3/IJSM%20Manuscript%2020_04_2022.pdf",
-      "url_oa": ""
+      "url_oa": "https://addi.ehu.eus/bitstream/10810/78237/3/IJSM%20Manuscript%2020_04_2022.pdf"
     },
     {
       "put_code": 109655970,
@@ -681,7 +681,7 @@
       ],
       "abstract": "The prediction of out-of-sample values is an interesting problem in any regression model. In the context of penalized smoothing using a mixed-model reparameterization, a general framework has been proposed for predicting in additive models but without interaction terms. The aim of this paper is to generalize this work, extending the methodology proposed in the multidimensional case, to models that include interaction terms, i.e., when prediction is carried out in a multidimensional setting. Our method fits the data, predicts new observations at the same time, and uses constraints to ensure a consistent fit or impose further restrictions on predictions. We have also developed this method for the so-called smooth-ANOVA model, which allows us to include interaction terms that can be decomposed into the sum of several smooth functions. We also develop this methodology for the so-called smooth-ANOVA models, which allow us to include interaction terms that can be decomposed as a sum of several smooth functions. To illustrate the method, two real data sets were used, one for predicting the mortality of the U.S. population in a logarithmic scale, and the other for predicting the aboveground biomass of Populus trees as a smooth function of height and diameter. We examine the performance of interaction and the smooth-ANOVA model through simulation studies.",
       "url_pdf": "https://www.mdpi.com/2227-7390/9/15/1761/pdf?version=1627658354",
-      "url_oa": ""
+      "url_oa": "https://www.mdpi.com/2227-7390/9/15/1761/pdf?version=1627658354"
     },
     {
       "put_code": 102766273,
@@ -737,7 +737,7 @@
       ],
       "abstract": "Injuries have a negative impact on the development of football players. Maturation is a potential risk factor for football injuries but available data on this topic provide limited evidence due to methodological shortcomings. The aim of this study was to describe the injury burden of male academy football players according to growth curve‐derived maturity status and timing. Injury and growth data were collected from 2000 to 2020. Longitudinal height records for 110 individual players were fitted with the Super‐Imposition by Translation and Rotation model to estimate age at peak height velocity (PHV). Players were clustered according to maturity status (pre‐, circa‐, post‐PHV, or adults) and timing (early, on‐time, late maturers). Overall and specific injury burdens (days lost/player‐season) and rate ratios for comparisons between groups were calculated. Overall injury burden increased with advanced maturity status; pre‐PHV players had 3.2‐, 3.7‐, and 5.5‐times lower burden compared with circa‐PHV, post‐PHV, and adult players, respectively. Growth‐related injuries were more burdensome circa‐PHV, while muscle and joint/ligament injuries had a higher impact post‐PHV and in adults. Further, in the pre‐PHV period, late maturers showed lower burden of overall, growth‐related, anterior inferior iliac spine osteochondrosis, and knee joint/ligament injuries compared with on‐time maturers. In adult players, however, injuries were less burdensome for early maturers than on‐time and late maturers. In addition, joint/ligament injuries of adult late maturers were 4.5‐times more burdensome than those of early maturers. Therefore, monitoring maturity seems crucial to define each player's maturation profile and facilitate design of targeted injury prevention programmes. Highlights Injury burden is significantly lower in football players at pre‐peak height velocity (PHV). Growth‐related injuries are most burdensome circa‐PHV, while muscle and joint/ligament injuries are more burdensome post‐PHV and especially in adults. Before PHV, growth‐related and knee joint/ligament injuries have lower burden in players who mature late than those who mature on‐time. Adult late maturers have greater burden of overall and joint/ligament injuries than early maturers. Football academies should regularly assess the maturity status and timing of young football players, as the impact of injuries varies with maturation status and timing. Management of the maturity‐related injury risk profile, in combination with other relevant factors (training load, neuromuscular and biomechanical factors, physiotherapy, coaching, communication, psychosocial factors …), might help improve the success of player development programmes and protect the health of young football players.",
       "url_pdf": "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf",
-      "url_oa": ""
+      "url_oa": "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf"
     },
     {
       "put_code": 131296615,
@@ -803,7 +803,7 @@
       ],
       "abstract": "",
       "url_pdf": "https://www.sciencedirect.com/science/article/pii/S030438001930434X",
-      "url_oa": ""
+      "url_oa": "https://www.sciencedirect.com/science/article/pii/S030438001930434X"
     },
     {
       "put_code": 131296609,
@@ -856,8 +856,8 @@
         "admin"
       ],
       "abstract": "Growth curve studies are typically conducted to evaluate differences between group or treatment-specific curves. Most analyses focus solely on the growth curves, but it has been argued that the derivative of growth curves can highlight differences between groups that may be masked when considering the raw curves only. Motivated by the desire to estimate derivative curves hierarchically, we introduce a new sequence of quotient differences (empirical derivatives) which, among other things, are well behaved near the boundaries compared with other sequences in the literature. Using the sequence of quotient differences, we develop a Bayesian method to estimate curve derivatives in a multilevel setting (a common scenario in growth studies) and show how the method can be used to estimate individual and group derivative curves and to make comparisons. We apply the new methodology to data collected from a study conducted to explore the effect that radiation-based therapies have on growth in female children diagnosed with acute lymphoblastic leukaemia.",
-      "url_pdf": "https://bird.bcamath.org/bitstream/handle/20.500.11824/1097/GrowthCurveDerivativesPublic.pdf;jsessionid=04A8341C8C26013644A0DC933C4541D9?sequence=3",
-      "url_oa": ""
+      "url_pdf": "",
+      "url_oa": "http://hdl.handle.net/20.500.11824/1097"
     },
     {
       "put_code": 51105946,
@@ -877,7 +877,7 @@
       ],
       "abstract": "Patient‐reported outcomes (PROs) are currently being increasingly used as primary outcome measures in observational and experimental studies since they inform clinicians and researchers about the health‐status of patients and generate data to facilitate improved care. PROs usually appear as discrete and bounded with U, J, or inverse J shapes, and hence, exponential family members offer inadequate distributional fits. The beta‐binomial distribution has been proposed in the literature to fit PROs. However, the fact that the beta‐binomial distribution does not belong to the exponential family limits its applicability in the regression model context, and classical estimation approaches are not straightforward. Moreover, PROs are usually measured in a longitudinal framework in which individuals are followed up for a certain period. Hence, each individual obtains several scores of the PRO over time, which leads to the repeated measures and defines the correlation structure in the data. In this work, we have developed and proposed an estimation procedure for the analysis of correlated discrete and bounded outcomes, particularly PROs, by a beta‐binomial mixed‐effects model. Additionally, we have implemented the methodology in the PROreg package in R. Because there are similar approaches in the literature to address the same issue, this work also incorporates a comparison study between our proposal and alternative methodologies commonly implemented in R and shows the superior performance of our estimation procedure. This paper was motivated by the analysis of the health‐status of patients with chronic obstructive pulmonary disease, where the main objective is the assessment of risk factors that may affect the evolution of the disease. The application of the proposed approach in the study leads to clinically relevant results.",
       "url_pdf": "https://bird.bcamath.org/bitstream/handle/20.500.11824/903/Najera%20et%20al%20(2018)%20-%20Biometrical%20Journal.pdf?sequence=1",
-      "url_oa": ""
+      "url_oa": "https://bird.bcamath.org/bitstream/handle/20.500.11824/903/Najera%20et%20al%20(2018)%20-%20Biometrical%20Journal.pdf?sequence=1"
     },
     {
       "put_code": 47645338,
@@ -918,7 +918,7 @@
       ],
       "abstract": "Health-related quality of life has become an increasingly important indicator of health status in clinical trials and epidemiological research. Moreover, the study of the relationship of health-related quality of life with patients and disease characteristics has become one of the primary aims of many health-related quality of life studies. Health-related quality of life scores are usually assumed to be distributed as binomial random variables and often highly skewed. The use of the beta-binomial distribution in the regression context has been proposed to model such data; however, the beta-binomial regression has been performed by means of two different approaches in the literature: (i) beta-binomial distribution with a logistic link; and (ii) hierarchical generalized linear models. None of the existing literature in the analysis of health-related quality of life survey data has performed a comparison of both approaches in terms of adequacy and regression parameter interpretation context. This paper is motivated by the analysis of a real data application of health-related quality of life outcomes in patients with Chronic Obstructive Pulmonary Disease, where the use of both approaches yields to contradictory results in terms of covariate effects significance and consequently the interpretation of the most relevant factors in health-related quality of life. We present an explanation of the results in both methodologies through a simulation study and address the need to apply the proper approach in the analysis of health-related quality of life survey data for practitioners, providing an R package.",
       "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/343/1/SMMR_NajeraLeeArostegui2017.pdf",
-      "url_oa": ""
+      "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/343/1/SMMR_NajeraLeeArostegui2017.pdf"
     },
     {
       "put_code": 31645415,
@@ -942,7 +942,7 @@
       ],
       "abstract": "Seagrass beds are among the most valuable ecosystems in the world but they are also among the ones most affected by human activities, and they have decreased significantly in recent decades. In many areas, such as in the Basque Country (northern Spain), seagrass beds occupy areas that are also of interest for human activities such as recreation and shellfishing. They may therefore face a number of pressures that cause damage or irreversible states. Taking into account the limited distribution of seagrass beds in the Basque Country and the interest in their conservation, an eight-month field experiment focusing on the Zostera noltei growing season was carried out to evaluate the effect of shellfish gathering. We used generalized linear models to assess different intensities of trampling and digging, as the most important pressures of shellfishing applied to Zostera noltei beds. The results indicated that shoot density of Z. noltei was negatively altered by trampling treatments and positively affected (as a recovery) by digging treatments. This finding suggests that shellfishing adversely affects seagrass abundance and is potentially responsible for its low density in the Oka estuary. Our findings are important for management and should be taken into account in seagrass conservation and restoration programmes.",
       "url_pdf": "http://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/1691/2224",
-      "url_oa": ""
+      "url_oa": "http://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/1691/2224"
     },
     {
       "put_code": 131296616,
@@ -967,9 +967,9 @@
         "Jose I. López",
         "Banafshé Larijani"
       ],
-      "abstract": "PURPOSE: Clear cell Renal Cell Carcinomas (ccRCC), the largest group of renal tumours, are resistant to classical therapies. The determination of the functional state of actionable biomarkers for the assessment of these adenocarcinomas is essential. The dysregulation of the oncoprotein, PKB/Akt has been linked with poor prognoses in human cancers. MATERIAL & METHODS: We analysed the status of the PKB/Akt pathway in a representative tumour tissue microarray obtained from the primary tumours and their metastases in 60 ccRCC with long term follow up. We sought to define the evolution of this pathway from the primary tumour to the metastatic event and to know the impact of its functional state in tumour aggressiveness and patient survival. Two-site time resolved amplified FRET (A-FRET) was utilised for assessing the activation state of PKB/Akt and this was compared to conventional immunohistochemistry measurements. RESULTS: = 0.548). CONCLUSIONS: Quantitative determination of PKB/Akt activation in ccRCC primary tumours alongside other diagnostics tools could prove key in taking oncologists closer to an efficient personalised therapy in ccRCC patients. GENERAL SIGNIFICANCE: The quantitative imaging technology based on Amplified-FRET can rapidly analyse protein activation states and molecular interactions. It could be used for prognosis and assess drug function during the early cycles of chemotherapy. It enables evaluation of clinical efficiency of personalised cancer treatment.",
+      "abstract": "PURPOSE: Clear cell Renal Cell Carcinomas (ccRCC), the largest group of renal tumours, are resistant to classical therapies. The determination of the functional state of actionable biomarkers for the assessment of these adenocarcinomas is essential. The dysregulation of the oncoprotein, PKB/Akt has been linked with poor prognoses in human cancers. MATERIAL & METHODS: We analysed the status of the PKB/Akt pathway in a representative tumour tissue microarray obtained from the primary tumours and their metastases in 60 ccRCC with long term follow up. We sought to define the evolution of this pathway from the primary tumour to the metastatic event and to know the impact of its functional state in tumour aggressiveness and patient survival. Two-site time resolved amplified FRET (A-FRET) was utilised for assessing the activation state of PKB/Akt and this was compared to conventional immunohistochemistry measurements. RESULTS: Activation state of PKB/Akt in primary tumours defined by A-FRET correlated with poorer overall survival (hazard ratio 0.228; p = 0.002). Whereas, increased protein expression of phosphoPKB/Akt, identified using classical immunohistochemistry, yielded no significant difference (hazard ratio 1.390; p = 0.548). CONCLUSIONS: Quantitative determination of PKB/Akt activation in ccRCC primary tumours alongside other diagnostics tools could prove key in taking oncologists closer to an efficient personalised therapy in ccRCC patients. GENERAL SIGNIFICANCE: The quantitative imaging technology based on Amplified-FRET can rapidly analyse protein activation states and molecular interactions. It could be used for prognosis and assess drug function during the early cycles of chemotherapy. It enables evaluation of clinical efficiency of personalised cancer treatment.",
       "url_pdf": "https://www.sciencedirect.com/science/article/pii/S2214647417300363/pdf",
-      "url_oa": ""
+      "url_oa": "https://www.sciencedirect.com/science/article/pii/S2214647417300363/pdf"
     },
     {
       "put_code": 131296619,
@@ -1072,8 +1072,8 @@
         "Peter Toscas"
       ],
       "abstract": "",
-      "url_pdf": "https://bird.bcamath.org/bitstream/handle/20.500.11824/119/Lee_Toscas_EnvEcolStats.pdf;jsessionid=6F52B1146DE39EB270B2D62A72E501BC?sequence=1",
-      "url_oa": ""
+      "url_pdf": "",
+      "url_oa": "http://hdl.handle.net/20.500.11824/119"
     },
     {
       "put_code": 27198124,

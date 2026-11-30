@@ -28,5 +28,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf"
 orcid_put_code: 131296621
 ---

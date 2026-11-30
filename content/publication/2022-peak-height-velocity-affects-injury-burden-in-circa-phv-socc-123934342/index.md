@@ -27,5 +27,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://addi.ehu.eus/bitstream/10810/78237/3/IJSM%20Manuscript%2020_04_2022.pdf"
 orcid_put_code: 123934342
 ---

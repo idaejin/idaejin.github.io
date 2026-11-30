@@ -20,5 +20,8 @@ url_project: ""
 url_slides: ""
 url_source: ""
 url_video: ""
+links:
+  - name: Open access
+    url: "https://bird.bcamath.org/bitstream/handle/20.500.11824/903/Najera%20et%20al%20(2018)%20-%20Biometrical%20Journal.pdf?sequence=1"
 orcid_put_code: 51105946
 ---
