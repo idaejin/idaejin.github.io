@@ -22,6 +22,6 @@ url_source: ""
 url_video: ""
 links:
   - name: Open access
-    url: "https://www.ncbi.nlm.nih.gov/pmc/articles/4493908"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493908/"
 orcid_put_code: 27198126
 ---
