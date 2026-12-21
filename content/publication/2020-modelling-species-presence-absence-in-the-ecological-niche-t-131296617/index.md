@@ -15,7 +15,7 @@ publication: "*Ecological Modelling*"
 publication_short: ""
 abstract: ""
 featured: false
-url_pdf: "https://www.sciencedirect.com/science/article/pii/S030438001930434X"
+url_pdf: ""
 url_code: ""
 url_dataset: ""
 url_poster: ""
@@ -25,6 +25,6 @@ url_source: ""
 url_video: ""
 links:
   - name: Open access
-    url: "https://www.sciencedirect.com/science/article/pii/S030438001930434X"
+    url: "http://hdl.handle.net/20.500.11824/1067"
 orcid_put_code: 131296617
 ---
