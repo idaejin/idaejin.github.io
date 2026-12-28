@@ -1,7 +1,7 @@
 {
   "orcid": "0000-0002-8995-8535",
   "source": "https://pub.orcid.org/v3.0/0000-0002-8995-8535/works",
-  "count": 52,
+  "count": 60,
   "publications": [
     {
       "put_code": 233120392,
@@ -62,6 +62,104 @@
       "url_oa": ""
     },
     {
+      "put_code": 237778055,
+      "title": "Stochastic EM Estimation and Inference for Zero-Inflated Beta-Binomial Mixed Models for Longitudinal Count Data",
+      "year": "2026",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "",
+      "journal": "Arxiv",
+      "url": "",
+      "source": "Web of Science",
+      "authors": [
+        "admin"
+      ],
+      "abstract": "",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778056,
+      "title": "Soil texture prediction with Bayesian generalized additive models for spatial compositional data",
+      "year": "2026",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1007/s00477-026-03339-3",
+      "journal": "STOCHASTIC ENVIRONMENTAL RESEARCH AND RISK ASSESSMENT",
+      "url": "https://doi.org/10.1007/s00477-026-03339-3",
+      "source": "Web of Science",
+      "authors": [
+        "Joaquín Martínez-Minaya",
+        "Lore Zumeta-Olaskoaga",
+        "admin"
+      ],
+      "abstract": "Compositional data (CoDa) plays an important role in many fields such as ecology, geology, and biology. The most widely used modeling approaches are based on the Dirichlet and the logistic-normal formulation under Aitchison geometry. Recent developments in simplex geometry allow regression models to be expressed in terms of coordinates and their coefficients to be estimated. Once the model is projected into real space, a multivariate Gaussian regression can be employed. However, most existing methods focus on linear models, and there is a lack of flexible alternatives such as additive or spatial models, especially within a Bayesian framework and with practical implementation details. In this work, we present a geoadditive regression model for CoDa from a Bayesian perspective using the \\texttt{brms} package in R. The model applies the isometric log-ratio (ilr) transformation and penalized splines to incorporate nonlinear effects. We also propose two new Bayesian goodness-of-fit measures for CoDa regression: BR-CoDa- R 2 and BM-CoDa- R 2, extending the Bayesian R 2 to the compositional setting. These measures, alongside WAIC, support model selection and evaluation. The methodology is validated through simulation studies and applied to predict soil texture composition in the Basque Country. Results demonstrate good performance, interpretable spatial patterns, and reliable quantification of explained variability in compositional outcomes.",
+      "url_pdf": "https://www.researchsquare.com/article/rs-7575832/latest.pdf",
+      "url_oa": "https://www.researchsquare.com/article/rs-7575832/latest.pdf"
+    },
+    {
+      "put_code": 237778057,
+      "title": "Modeling psychological profiles in volleyball via mixed-type Bayesian networks",
+      "year": "2026",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1186/s40537-026-01448-y",
+      "journal": "JOURNAL OF BIG DATA",
+      "url": "https://doi.org/10.1186/s40537-026-01448-y",
+      "source": "Web of Science",
+      "authors": [
+        "Maria Iannario",
+        "admin",
+        "Manuele Leonelli"
+      ],
+      "abstract": "Psychological attributes rarely operate in isolation: coaches and practitioners reason about networks of related traits rather than single indicators. We analyze a new dataset of 164 female volleyball players from Italy’s C and D leagues that combines standardized psychological profiling with background information. To learn directed relationships among mixed-type variables (ordinal questionnaire scores, categorical demographics, and continuous indicators), we introduce a hybrid structure learning approach that combines a latent Gaussian copula representation with a constraint-based skeleton and a score-based refinement to produce a single directed acyclic graph. We also study a bootstrap-aggregated variant to improve stability. In simulation studies spanning sample size, sparsity, and dimensionality, the proposed method achieves lower structural error and higher edge recovery than recent copula-based alternatives while maintaining high specificity. Applied to volleyball, the learned network organizes mental skills around goal setting and self-confidence, with emotional arousal linking motivation and anxiety, and places key personality traits, most notably neuroticism and extraversion, upstream of skill clusters. Scenario analyses quantify how improvements in specific skills propagate through the network to shift preparation, confidence, and self-esteem. Overall, the approach provides an interpretable, data-driven framework for profiling psychological traits in sport and for supporting decisions in athlete development.",
+      "url_pdf": "https://link.springer.com/content/pdf/10.1186/s40537-026-01448-y.pdf",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778061,
+      "title": "Dynamic disagreeing neighbors: A deep dive into complexity estimation",
+      "year": "2026",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1016/j.neucom.2025.132076",
+      "journal": "NEUROCOMPUTING",
+      "url": "https://doi.org/10.1016/j.neucom.2025.132076",
+      "source": "Web of Science",
+      "authors": [
+        "Víctor Aceña",
+        "Carmen Lancho",
+        "Isaac Martín De Diego",
+        "Javier M. Moguerza",
+        "admin"
+      ],
+      "abstract": "This study explores dataset complexity estimation and its relationship with classification performance. Widely-used measures like the k-Disagreeing Neighbors (kDN) are limited by their reliance on a fixed number of neighbors ( k ) and their discrete output, which can lead to coarse estimations. To address these issues, we introduce Dynamic Disagreeing Neighbors (DDN), a measure that incorporates dynamic, density-aware neighborhoods and distance-based weighting to provide a smoother, more flexible complexity estimation. We conduct a large-scale empirical study on 65 binary datasets, comparing DDN against kDN and other state-of-the-art measures, analyzing the impact of the k parameter and class imbalance on the alignment with classifier performance. Our results show that DDN provides a more robust and stable correspondence with performance. Furthermore, we demonstrate that in a predictive modeling task, a regression model using DDN as a feature is significantly more accurate at estimating dataset performance than models using other complexity measures. These findings not only deepen our understanding of complexity estimation but also pave the way for more informed classifier selection and data preprocessing strategies.",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778054,
+      "title": "Bayesian joint modeling of longitudinal patient-reported outcomes and survival: an application to chronic obstructive pulmonary disease",
+      "year": "2026",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "",
+      "journal": "Arxiv",
+      "url": "",
+      "source": "Web of Science",
+      "authors": [
+        "admin"
+      ],
+      "abstract": "",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
       "put_code": 190617755,
       "title": "Hierarchical compromise optimization of ambulance locations under stochastic travel times",
       "year": "2025",
@@ -79,71 +177,6 @@
         "María Merino"
       ],
       "abstract": "The location of ambulances is a crucial strategic decision for Emergency Medical Services (EMS). The base stations must achieve efficient dispatching under the inherent uncertainty of emergency locations and travel times. Additionally, managers need decision-support models that incorporate the multi-objective nature of such an efficient system. This paper bridges the gap between these requirements by developing a multi-objective hierarchical compromise optimization framework under stochastic travel times. Our hierarchical compromise optimization approach leverages quasi-optimal coverage solutions to provide EMS managers with flexibility in balancing (a) minimal average response time, (b) maximal resource adequacy, and (c) minimal worst-case response times. The stochasticity of travel times is incorporated into the models using a methodology to estimate continuous probability distributions for available and non-available historical data. The proposed modeling induces cross-scenario constraints, which are computationally challenging as the problem size increases. We tackle this issue by presenting an ad-hoc extension of a primal scenario-decomposition algorithm that deals with such constraints. This extension achieves superior performance over state-of-the-art optimization software. Finally, we use real-world data from the Basque Public Healthcare System to test the framework and prove the managerial interest of the obtained results.",
-      "url_pdf": "",
-      "url_oa": ""
-    },
-    {
-      "put_code": 189814278,
-      "title": "Evaluating short-term forecast accuracy across COVID-19 waves using penalized spline models",
-      "year": "2025",
-      "month": "12",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1016/j.ijmedinf.2025.106079",
-      "journal": "International Journal of Medical Informatics",
-      "url": "http://dx.doi.org/10.1016/j.ijmedinf.2025.106079",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Nere Larrea",
-        "admin",
-        "Irantzu Barrio",
-        "Inmaculada Arostegui",
-        "Eduardo Millan",
-        "Jose María Quintana"
-      ],
-      "abstract": "",
-      "url_pdf": "",
-      "url_oa": ""
-    },
-    {
-      "put_code": 197202955,
-      "title": "Dynamic disagreeing neighbors: A deep dive into complexity estimation",
-      "year": "2025",
-      "month": "11",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1016/j.neucom.2025.132076",
-      "journal": "Neurocomputing",
-      "url": "http://dx.doi.org/10.1016/j.neucom.2025.132076",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Víctor Aceña",
-        "Carmen Lancho",
-        "Isaac Martín De Diego",
-        "Javier M. Moguerza",
-        "admin"
-      ],
-      "abstract": "This study explores dataset complexity estimation and its relationship with classification performance. Widely-used measures like the k-Disagreeing Neighbors (kDN) are limited by their reliance on a fixed number of neighbors ( k ) and their discrete output, which can lead to coarse estimations. To address these issues, we introduce Dynamic Disagreeing Neighbors (DDN), a measure that incorporates dynamic, density-aware neighborhoods and distance-based weighting to provide a smoother, more flexible complexity estimation. We conduct a large-scale empirical study on 65 binary datasets, comparing DDN against kDN and other state-of-the-art measures, analyzing the impact of the k parameter and class imbalance on the alignment with classifier performance. Our results show that DDN provides a more robust and stable correspondence with performance. Furthermore, we demonstrate that in a predictive modeling task, a regression model using DDN as a feature is significantly more accurate at estimating dataset performance than models using other complexity measures. These findings not only deepen our understanding of complexity estimation but also pave the way for more informed classifier selection and data preprocessing strategies.",
-      "url_pdf": "",
-      "url_oa": ""
-    },
-    {
-      "put_code": 194186761,
-      "title": "Understanding support for AI regulation: A Bayesian network perspective",
-      "year": "2025",
-      "month": "09",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1177/18479790251383310",
-      "journal": "International Journal of Engineering Business Management",
-      "url": "http://dx.doi.org/10.1177/18479790251383310",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Andrea Cremaschi",
-        "admin",
-        "Manuele Leonelli"
-      ],
-      "abstract": "As artificial intelligence (AI) becomes increasingly embedded in public and private life, understanding how citizens perceive its risks, benefits, and regulatory needs is essential. To inform ongoing regulatory efforts such as the European Union’s proposed AI Act, this study models public attitudes using Bayesian networks learned from the nationally representative 2023 German survey Current Questions on AI. The survey includes variables on AI interest, exposure, perceived threats and opportunities, awareness of EU regulation, and support for legal restrictions, along with key demographic and political indicators. We estimate probabilistic models that reveal how personal engagement and techno-optimism shape public perceptions, and how political orientation and age influence regulatory attitudes. Sobol indices and conditional inference identify belief patterns and scenario-specific responses across population profiles. We show that awareness of regulation is driven by information-seeking behavior, while support for legal requirements depends strongly on perceived policy adequacy and political alignment. Our approach offers a transparent, data-driven framework for identifying which public segments are most responsive to AI policy initiatives, providing insights to inform risk communication and governance strategies. We illustrate this through a focused analysis of support for AI regulation, quantifying the influence of political ideology, perceived risks, and regulatory awareness under different scenarios.",
       "url_pdf": "",
       "url_oa": ""
     },
@@ -171,27 +204,6 @@
       "url_oa": ""
     },
     {
-      "put_code": 185463016,
-      "title": "On the modeling of dynamic queue formation and decision-making in pedestrian dynamics simulations",
-      "year": "2025",
-      "month": "07",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1016/j.simpat.2025.103130",
-      "journal": "Simulation Modelling Practice and Theory",
-      "url": "http://dx.doi.org/10.1016/j.simpat.2025.103130",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Ander García",
-        "Dariel Hernández-Delfin",
-        "admin",
-        "Marco Ellero"
-      ],
-      "abstract": "",
-      "url_pdf": "",
-      "url_oa": "https://doi.org/10.2139/ssrn.5057249"
-    },
-    {
       "put_code": 172610247,
       "title": "Flexible modelling of time-varying exposures and recurrent events to analyse training load effects in team sports injuries",
       "year": "2025",
@@ -209,6 +221,88 @@
       ],
       "abstract": "We present a flexible modelling approach to analyse time-varying exposures and recurrent events in team sports injuries. The approach is based on the piece-wise exponential additive mixed model where the effects of past exposures (i.e. high-intensity training loads) may accumulate over time and present complex forms of association. In order to identify a relevant time window at which past exposures have an impact on the current risk, we propose a penalty approach. We conduct a simulation study to evaluate the performance of the proposed model, under different true weight functions and different levels of heterogeneity between recurrent events. Finally, we illustrate the approach with a case study application involving an elite male football team participating in the Spanish LaLiga competition. The cohort includes time-loss injuries and external training load variables tracked by Global Positioning System devices, during the seasons 2017–2018 and 2018–2019.",
       "url_pdf": "https://academic.oup.com/jrsssc/advance-article-pdf/doi/10.1093/jrsssc/qlae059/60831962/qlae059.pdf",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778063,
+      "title": "Will AI Take My Job? Evolving Perceptions of Automation and Labor Risk in Latin America",
+      "year": "2025",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "",
+      "journal": "PROCEEDINGS OF THE EIGHTH AAAI/ACM CONFERENCE ON AI, ETHICS, AND SOCIETY, AIES-25, VOL 8 NO 1",
+      "url": "",
+      "source": "Web of Science",
+      "authors": [
+        "admin"
+      ],
+      "abstract": "",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778064,
+      "title": "Understanding support for AI regulation: A Bayesian network perspective",
+      "year": "2025",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1177/18479790251383310",
+      "journal": "INTERNATIONAL JOURNAL OF ENGINEERING BUSINESS MANAGEMENT",
+      "url": "https://doi.org/10.1177/18479790251383310",
+      "source": "Web of Science",
+      "authors": [
+        "Andrea Cremaschi",
+        "admin",
+        "Manuele Leonelli"
+      ],
+      "abstract": "As artificial intelligence (AI) becomes increasingly embedded in public and private life, understanding how citizens perceive its risks, benefits, and regulatory needs is essential. To inform ongoing regulatory efforts such as the European Union’s proposed AI Act, this study models public attitudes using Bayesian networks learned from the nationally representative 2023 German survey Current Questions on AI. The survey includes variables on AI interest, exposure, perceived threats and opportunities, awareness of EU regulation, and support for legal restrictions, along with key demographic and political indicators. We estimate probabilistic models that reveal how personal engagement and techno-optimism shape public perceptions, and how political orientation and age influence regulatory attitudes. Sobol indices and conditional inference identify belief patterns and scenario-specific responses across population profiles. We show that awareness of regulation is driven by information-seeking behavior, while support for legal requirements depends strongly on perceived policy adequacy and political alignment. Our approach offers a transparent, data-driven framework for identifying which public segments are most responsive to AI policy initiatives, providing insights to inform risk communication and governance strategies. We illustrate this through a focused analysis of support for AI regulation, quantifying the influence of political ideology, perceived risks, and regulatory awareness under different scenarios.",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778006,
+      "title": "On the modeling of dynamic queue formation and decision-making in pedestrian dynamics simulations",
+      "year": "2025",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1016/j.simpat.2025.103130",
+      "journal": "SIMULATION MODELLING PRACTICE AND THEORY",
+      "url": "https://doi.org/10.1016/j.simpat.2025.103130",
+      "source": "Web of Science",
+      "authors": [
+        "Ander García",
+        "Dariel Hernández-Delfin",
+        "admin",
+        "Marco Ellero"
+      ],
+      "abstract": "",
+      "url_pdf": "",
+      "url_oa": "https://doi.org/10.2139/ssrn.5057249"
+    },
+    {
+      "put_code": 237778068,
+      "title": "Evaluating short-term forecast accuracy across COVID-19 waves using penalized spline models",
+      "year": "2025",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1016/j.ijmedinf.2025.106079",
+      "journal": "INTERNATIONAL JOURNAL OF MEDICAL INFORMATICS",
+      "url": "https://doi.org/10.1016/j.ijmedinf.2025.106079",
+      "source": "Web of Science",
+      "authors": [
+        "Nere Larrea",
+        "admin",
+        "Irantzu Barrio",
+        "Inmaculada Arostegui",
+        "Eduardo Millan",
+        "Jose María Quintana"
+      ],
+      "abstract": "",
+      "url_pdf": "",
       "url_oa": ""
     },
     {
@@ -257,54 +351,6 @@
       "url_oa": "https://www.mdpi.com/2075-1680/13/10/662/pdf?version=1727336256"
     },
     {
-      "put_code": 169171764,
-      "title": "Obtaining patient phenotypes in SARS-CoV-2 pneumonia, and their association with clinical severity and mortality",
-      "year": "2024",
-      "month": "06",
-      "day": "25",
-      "type": "journal-article",
-      "doi": "10.1186/s41479-024-00132-0",
-      "journal": "Pneumonia",
-      "url": "http://dx.doi.org/10.1186/s41479-024-00132-0",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Fernando García-García",
-        "admin",
-        "Mónica Nieves-Ermecheo",
-        "Olaia Bronte",
-        "Pedro Pablo España",
-        "José María Quintana",
-        "Rosario Menéndez",
-        "Antoni Torres",
-        "Luis Alberto Ruiz Iturriaga",
-        "Isabel Urrutia",
-        "COVID-19 & Air Pollution Working Group"
-      ],
-      "abstract": "Background There exists consistent empirical evidence in the literature pointing out ample heterogeneity in terms of the clinical evolution of patients with COVID-19. The identification of specific phenotypes underlying in the population might contribute towards a better understanding and characterization of the different courses of the disease. The aim of this study was to identify distinct clinical phenotypes among hospitalized patients with SARS-CoV-2 pneumonia using machine learning clustering, and to study their association with subsequent clinical outcomes as severity and mortality. Methods Multicentric observational, prospective, longitudinal, cohort study conducted in four hospitals in Spain. We included adult patients admitted for in-hospital stay due to SARS-CoV-2 pneumonia. We collected a broad spectrum of variables to describe exhaustively each case: patient demographics, comorbidities, symptoms, physiological status, baseline examinations (blood analytics, arterial gas test), etc. For the development and internal validation of the clustering/phenotype models, the dataset was split into training and test sets (50% each). We proposed a sequence of machine learning stages: feature scaling, missing data imputation, reduction of data dimensionality via Kernel Principal Component Analysis (KPCA), and clustering with the k -means algorithm. The optimal cluster model parameters –including k , the number of phenotypes– were chosen automatically, by maximizing the average Silhouette score across the training set. Results We enrolled 1548 patients, each of them characterized by 92 clinical attributes ( d =109 features after variable encoding). Our clustering algorithm identified k =3 distinct phenotypes and 18 strongly informative variables: Phenotype A (788 cases [50.9% prevalence] – age $$\\sim$$ ∼ 57, Charlson comorbidity $$\\sim$$ ∼ 1, pneumonia CURB-65 score $$\\sim$$ ∼ 0 to 1, respiratory rate at admission $$\\sim$$ ∼ 18 min -1 , Fi O 2 $$\\sim$$ ∼ 21%, C-reactive protein CRP $$\\sim$$ ∼ 49.5 mg/dL [median within cluster]); phenotype B (620 cases [40.0%] – age $$\\sim$$ ∼ 75, Charlson $$\\sim$$ ∼ 5, CURB-65 $$\\sim$$ ∼ 1 to 2, respiration $$\\sim$$ ∼ 20 min -1 , Fi O 2 $$\\sim$$ ∼ 21%, CRP $$\\sim$$ ∼ 101.5 mg/dL); and phenotype C (140 cases [9.0%] – age $$\\sim$$ ∼ 71, Charlson $$\\sim$$ ∼ 4, CURB-65 $$\\sim$$ ∼ 0 to 2, respiration $$\\sim$$ ∼ 30 min -1 , Fi O 2 $$\\sim$$ ∼ 38%, CRP $$\\sim$$ ∼ 152.3 mg/dL). Hypothesis testing provided solid statistical evidence supporting an interaction between phenotype and each clinical outcome: severity and mortality. By computing their corresponding odds ratios, a clear trend was found for higher frequencies of unfavourable evolution in phenotype C with respect to B , as well as more unfavourable in phenotype B than in A . Conclusion A compound unsupervised clustering technique (including a fully-automated optimization of its internal parameters) revealed the existence of three distinct groups of patients – phenotypes. In turn, these showed strong associations with the clinical severity in the progression of pneumonia, and with mortality.",
-      "url_pdf": "https://pneumonia.biomedcentral.com/counter/pdf/10.1186/s41479-024-00132-0",
-      "url_oa": ""
-    },
-    {
-      "put_code": 160656920,
-      "title": "Patient-reported outcomes and survival analysis of chronic obstructive pulmonary disease patients: a two-stage joint modelling approach",
-      "year": "2024",
-      "month": "06",
-      "day": "19",
-      "type": "journal-article",
-      "doi": "10.57645/20.8080.02.17",
-      "journal": "SORT (Statistics and Operations Research Transactions)",
-      "url": "https://www.idescat.cat/sort/sort482/48.2.1.Galan-Arcicollar-etal.prov.pdf",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Cristina Galán-García Arcicollar",
-        "Josu Najera-Zuloaga",
-        "admin"
-      ],
-      "abstract": "",
-      "url_pdf": "https://www.idescat.cat/sort/sort482/48.2.1.Gal%C3%A1n-Arcicollar-etal.pdf",
-      "url_oa": ""
-    },
-    {
       "put_code": 155259909,
       "title": "Reliable prediction of difficult airway for tracheal intubation from patient preoperative photographs by machine learning methods",
       "year": "2024",
@@ -350,20 +396,87 @@
         "Rafael Zalacain Jorge"
       ],
       "abstract": "OBJECTIVE: To study the suitability of costsensitive ordinal artificial intelligence-machine learning (AIML) strategies in the prognosis of SARS-CoV-2 pneumonia severity. MATERIALS & METHODS: Observational, retrospective, longitudinal, cohort study in 4 hospitals in Spain. Information regarding demographic and clinical status was supplemented by socioeconomic data and air pollution exposures. We proposed AI-ML algorithms for ordinal classification via ordinal decomposition and for cost-sensitive learning via resampling techniques. For performance-based model selection, we defined a custom score including per-class sensitivities and asymmetric misprognosis costs. 260 distinct AI-ML models were evaluated via 10 repetitions of 5×5 nested cross-validation with hyperparameter tuning. Model selection was followed by the calibration of predicted probabilities. Final overall performance was compared against five well-established clinical severity scores and against a 'standard' (non-cost sensitive, non-ordinal) AI-ML baseline. In our best model, we also evaluated its explainability with respect to each of the input variables. RESULTS: The study enrolled n = 1548 patients: 712 experienced low, 238 medium, and 598 high clinical severity. d = 131 variables were collected, becoming d ' = 148 features after categorical encoding. Model selection resulted in our best-performing AI-ML pipeline having: a) no imputation of missing data, b) no feature selection (i.e. using the full set of d ' features), c) 'Ordered Partitions' ordinal decomposition, d) cost-based reimbalance, and e) a Histogram-based Gradient Boosting classifier. This best model (calibrated) obtained a median accuracy of 68.1% [67.3%, 68.8%] (95% confidence interval), a balanced accuracy of 57.0% [55.6%, 57.9%], and an overall area under the curve (AUC) 0.802 [0.795, 0.808]. In our dataset, it outperformed all five clinical severity scores and the 'standard' AI-ML baseline. DISCUSSION & CONCLUSION: We conducted an exhaustive exploration of AI-ML methods designed for both ordinal and cost-sensitive classification, motivated by a real-world application domain (clinical severity prognosis) in which these topics arise naturally. Our model with the best classification performance exploited successfully the ordering information of ground truth classes, coping with imbalance and asymmetric costs. However, these ordinal and cost-sensitive aspects are seldom explored in the literature.",
-      "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/1790/1/manuscript-repo.pdf",
-      "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/1790/1/manuscript-repo.pdf"
+      "url_pdf": "https://riunet.upv.es/bitstream/10251/207491/7/Garcia-GarciaLeeEspana%20-%20Cost-Sensitive%20Ordinal%20Classification%20Methods%20to%20Predict%20SARS-CoV-2%20Pneu....pdf",
+      "url_oa": "https://riunet.upv.es/bitstream/10251/207491/7/Garcia-GarciaLeeEspana%20-%20Cost-Sensitive%20Ordinal%20Classification%20Methods%20to%20Predict%20SARS-CoV-2%20Pneu....pdf"
     },
     {
-      "put_code": 169172150,
+      "put_code": 237778007,
+      "title": "Patient-reported outcomes and survival analysis of chronic obstructive pulmonary disease patients : a two-stage joint modelling approach",
+      "year": "2024",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.57645/20.8080.02.17",
+      "journal": "SORT-STATISTICS AND OPERATIONS RESEARCH TRANSACTIONS",
+      "url": "https://doi.org/10.57645/20.8080.02.17",
+      "source": "Web of Science",
+      "authors": [
+        "admin"
+      ],
+      "abstract": "Joint modelling has gained attention in longitudinal studies incorporating biomarkers and survival data. In the context of chronic diseases, patient evolution is often tracked through multiple assessments, with patient-reported outcomes playing a crucial role. The Beta-Binomial distribution is suggested as a suitable model for these longitudinal variables. However, its integration into joint modelling remains unexplored. This study introduces an estimation procedure for analyzing longitudinal patient-reported outcomes and survival data together. We compare different estimation approaches through simulation experiments, including the proposed model. Furthermore, the methodologies are applied to real data from a follow-up study on chronic obstructive pulmonary disease patients.",
+      "url_pdf": "https://www.idescat.cat/sort/sort482/48.2.1.Galán-Arcicollar-etal.pdf",
+      "url_oa": "https://www.idescat.cat/sort/sort482/48.2.1.Galán-Arcicollar-etal.pdf"
+    },
+    {
+      "put_code": 237778012,
+      "title": "Obtaining patient phenotypes in SARS-CoV-2 pneumonia, and their association with clinical severity and mortality",
+      "year": "2024",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1186/s41479-024-00132-0",
+      "journal": "PNEUMONIA",
+      "url": "https://doi.org/10.1186/s41479-024-00132-0",
+      "source": "Web of Science",
+      "authors": [
+        "Fernando García-García",
+        "admin",
+        "Mónica Nieves-Ermecheo",
+        "Olaia Bronte",
+        "Pedro Pablo España",
+        "José María Quintana",
+        "Rosario Menéndez",
+        "Antoni Torres",
+        "Luis Alberto Ruiz Iturriaga",
+        "Isabel Urrutia",
+        "COVID-19 & Air Pollution Working Group"
+      ],
+      "abstract": "Background There exists consistent empirical evidence in the literature pointing out ample heterogeneity in terms of the clinical evolution of patients with COVID-19. The identification of specific phenotypes underlying in the population might contribute towards a better understanding and characterization of the different courses of the disease. The aim of this study was to identify distinct clinical phenotypes among hospitalized patients with SARS-CoV-2 pneumonia using machine learning clustering, and to study their association with subsequent clinical outcomes as severity and mortality. Methods Multicentric observational, prospective, longitudinal, cohort study conducted in four hospitals in Spain. We included adult patients admitted for in-hospital stay due to SARS-CoV-2 pneumonia. We collected a broad spectrum of variables to describe exhaustively each case: patient demographics, comorbidities, symptoms, physiological status, baseline examinations (blood analytics, arterial gas test), etc. For the development and internal validation of the clustering/phenotype models, the dataset was split into training and test sets (50% each). We proposed a sequence of machine learning stages: feature scaling, missing data imputation, reduction of data dimensionality via Kernel Principal Component Analysis (KPCA), and clustering with the k -means algorithm. The optimal cluster model parameters –including k , the number of phenotypes– were chosen automatically, by maximizing the average Silhouette score across the training set. Results We enrolled 1548 patients, each of them characterized by 92 clinical attributes ( d =109 features after variable encoding). Our clustering algorithm identified k =3 distinct phenotypes and 18 strongly informative variables: Phenotype A (788 cases [50.9% prevalence] – age $$\\sim$$ ∼ 57, Charlson comorbidity $$\\sim$$ ∼ 1, pneumonia CURB-65 score $$\\sim$$ ∼ 0 to 1, respiratory rate at admission $$\\sim$$ ∼ 18 min -1 , Fi O 2 $$\\sim$$ ∼ 21%, C-reactive protein CRP $$\\sim$$ ∼ 49.5 mg/dL [median within cluster]); phenotype B (620 cases [40.0%] – age $$\\sim$$ ∼ 75, Charlson $$\\sim$$ ∼ 5, CURB-65 $$\\sim$$ ∼ 1 to 2, respiration $$\\sim$$ ∼ 20 min -1 , Fi O 2 $$\\sim$$ ∼ 21%, CRP $$\\sim$$ ∼ 101.5 mg/dL); and phenotype C (140 cases [9.0%] – age $$\\sim$$ ∼ 71, Charlson $$\\sim$$ ∼ 4, CURB-65 $$\\sim$$ ∼ 0 to 2, respiration $$\\sim$$ ∼ 30 min -1 , Fi O 2 $$\\sim$$ ∼ 38%, CRP $$\\sim$$ ∼ 152.3 mg/dL). Hypothesis testing provided solid statistical evidence supporting an interaction between phenotype and each clinical outcome: severity and mortality. By computing their corresponding odds ratios, a clear trend was found for higher frequencies of unfavourable evolution in phenotype C with respect to B , as well as more unfavourable in phenotype B than in A . Conclusion A compound unsupervised clustering technique (including a fully-automated optimization of its internal parameters) revealed the existence of three distinct groups of patients – phenotypes. In turn, these showed strong associations with the clinical severity in the progression of pneumonia, and with mortality.",
+      "url_pdf": "https://pneumonia.biomedcentral.com/counter/pdf/10.1186/s41479-024-00132-0",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778020,
+      "title": "Multidimensional beta-binomial regression model: A joint analysis of patient-reported outcomes",
+      "year": "2024",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1177/1471082x231151311",
+      "journal": "STATISTICAL MODELLING",
+      "url": "https://doi.org/10.1177/1471082x231151311",
+      "source": "Web of Science",
+      "authors": [
+        "Josu Najera-Zuloaga",
+        "admin",
+        "Cristobal Esteban",
+        "Inmaculada Arostegui"
+      ],
+      "abstract": "Patient-reported outcomes (PROs) are often used as primary outcomes in clinical research studies. PROs are usually measured in ordinal scales and they tend to have excess variability beyond the binomial distribution, a property called overdispersion. Beta-binomial distribution has been previously proposed in this context in order to fit PROs, and beta-binomial regression (BBR) as a good alternative for modelling purposes, including the extension to mixed-effects models in a longitudinal framework. Many PROs have various health dimensions, which are commonly correlated within subjects. However, in clinical analysis, dimensions are separately analysed. In this work, we propose a multidimensional BBR model that incorporates a multidimensional outcome including several PROs in a joint analysis. The proposal has been evaluated and compared to the independent analysis through a simulation study and a real data application with patients with respiratory disease. Results show the advantages that a multidimensional approach offers in terms of parameter significance and interpretation. Additionally, the methods proposed in this work are implemented in the PROreg R-package developed by the authors.",
+      "url_pdf": "",
+      "url_oa": "http://hdl.handle.net/10810/72885"
+    },
+    {
+      "put_code": 237778013,
       "title": "Analysis of local density during football stadium access: Integrating pedestrian flow simulations and empirical data",
       "year": "2024",
-      "month": "03",
+      "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.physa.2024.129635",
-      "journal": "Physica A: Statistical Mechanics and its Applications",
-      "url": "http://dx.doi.org/10.1016/j.physa.2024.129635",
-      "source": "Dae-Jin Lee",
+      "journal": "PHYSICA A-STATISTICAL MECHANICS AND ITS APPLICATIONS",
+      "url": "https://doi.org/10.1016/j.physa.2024.129635",
+      "source": "Web of Science",
       "authors": [
         "Ander García",
         "Dariel Hernández-Delfin",
@@ -394,82 +507,6 @@
         "Rolando De la Cruz"
       ],
       "abstract": "In this work, we propose an extension of a semiparametric nonlinear mixed‐effects model for longitudinal data that incorporates more flexibility with penalized splines (P‐splines) as smooth terms. The novelty of the proposed approach consists of the formulation of the model within the stochastic approximation version of the EM algorithm for maximum likelihood, the so‐called SAEM algorithm. The proposed approach takes advantage of the formulation of a P‐spline as a mixed‐effects model and the use of the computational advantages of the existing software for the SAEM algorithm for the estimation of the random effects and the variance components. Additionally, we developed a supervised classification method for these non‐linear mixed models using an adaptive importance sampling scheme. To illustrate our proposal, we consider two studies on pregnant women where two biomarkers are used as indicators of changes during pregnancy. In both studies, information about the women's pregnancy outcomes is known. Our proposal provides a unified framework for the classification of longitudinal profiles that may have important implications for the early detection and monitoring of pregnancy‐related changes and contribute to improved maternal and fetal health outcomes. We show that the proposed models improve the analysis of this type of data compared to previous studies. These improvements are reflected both in the fit of the models and in the classification of the groups.",
-      "url_pdf": "",
-      "url_oa": ""
-    },
-    {
-      "put_code": 138440641,
-      "title": "Impact of outdoor air pollution on severity and mortality in COVID-19 pneumonia",
-      "year": "2023",
-      "month": "10",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1016/j.scitotenv.2023.164877",
-      "journal": "Science of The Total Environment",
-      "url": "http://dx.doi.org/10.1016/j.scitotenv.2023.164877",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "O. Bronte",
-        "F. García-García",
-        "admin",
-        "I. Urrutia",
-        "A. Uranga",
-        "M. Nieves",
-        "J. Martínez-Minaya",
-        "J.M. Quintana",
-        "I. Arostegui",
-        "R. Zalacain",
-        "L.A. Ruiz-Iturriaga",
-        "L. Serrano",
-        "R. Menéndez",
-        "R. Méndez",
-        "A. Torres",
-        "C. Cilloniz",
-        "P.P. España"
-      ],
-      "abstract": "",
-      "url_pdf": "",
-      "url_oa": ""
-    },
-    {
-      "put_code": 142617831,
-      "title": "Derivative curve estimation in longitudinal studies using P-splines",
-      "year": "2023",
-      "month": "09",
-      "day": "18",
-      "type": "journal-article",
-      "doi": "10.1177/1471082x231178078",
-      "journal": "Statistical Modelling",
-      "url": "http://dx.doi.org/10.1177/1471082x231178078",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "María Alejandra Hernández",
-        "admin",
-        "María Xosé Rodríguez-álvarez",
-        "María Durbán"
-      ],
-      "abstract": "The estimation of curve derivatives is of interest in many disciplines. It allows the extraction of important characteristics to gain insight about the underlying process. In the context of longitudinal data, the derivative allows the description of biological features of the individuals or finding change regions of interest. Although there are several approaches to estimate subject-specific curves and their derivatives, there are still open problems due to the complicated nature of these time course processes. In this article, we illustrate the use of P-spline models to estimate derivatives in the context of longitudinal data. We also propose a new penalty acting at the population and the subject-specific levels to address under-smoothing and boundary problems in derivative estimation. The practical performance of the proposal is evaluated through simulations, and comparisons with an alternative method are reported. Finally, an application to longitudinal height measurements of 125 football players in a youth professional academy is presented, where the goal is to analyse their growth and maturity patterns over time.",
-      "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/1699/1/Derivative_curve_estimation_in_longitudinal_studies_using_P_splines.pdf",
-      "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/1699/1/Derivative_curve_estimation_in_longitudinal_studies_using_P_splines.pdf"
-    },
-    {
-      "put_code": 133903844,
-      "title": "Multidimensional beta-binomial regression model: A joint analysis of patient-reported outcomes",
-      "year": "2023",
-      "month": "04",
-      "day": "14",
-      "type": "journal-article",
-      "doi": "10.1177/1471082x231151311",
-      "journal": "Statistical Modelling",
-      "url": "https://journals.sagepub.com/doi/10.1177/1471082X231151311",
-      "source": "Dae-Jin Lee",
-      "authors": [
-        "Josu Najera-Zuloaga",
-        "admin",
-        "Cristobal Esteban",
-        "Inmaculada Arostegui"
-      ],
-      "abstract": "",
       "url_pdf": "",
       "url_oa": ""
     },
@@ -552,16 +589,66 @@
       "url_oa": "https://academica-e.unavarra.es/bitstreams/ccce04d2-d667-4a5c-a45c-629d3fd277a8/download"
     },
     {
-      "put_code": 131296618,
+      "put_code": 237778029,
+      "title": "The burden of injuries according to maturity status and timing: A two-decade study with 110 growth curves in an elite football academy",
+      "year": "2023",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1080/17461391.2021.2006316",
+      "journal": "EUROPEAN JOURNAL OF SPORT SCIENCE",
+      "url": "https://doi.org/10.1080/17461391.2021.2006316",
+      "source": "Web of Science",
+      "authors": [
+        "Xabier Monasterio",
+        "Susana M. Gil",
+        "Iraia Bidaurrazaga‐Letona",
+        "Jose A. Lekue",
+        "Juan M. Santisteban",
+        "Gontzal Diaz‐Beitia",
+        "admin",
+        "Lore Zumeta‐Olaskoaga",
+        "Imanol Martin‐Garetxana",
+        "Eder Bikandi",
+        "Jon Larruskain"
+      ],
+      "abstract": "Injuries have a negative impact on the development of football players. Maturation is a potential risk factor for football injuries but available data on this topic provide limited evidence due to methodological shortcomings. The aim of this study was to describe the injury burden of male academy football players according to growth curve‐derived maturity status and timing. Injury and growth data were collected from 2000 to 2020. Longitudinal height records for 110 individual players were fitted with the Super‐Imposition by Translation and Rotation model to estimate age at peak height velocity (PHV). Players were clustered according to maturity status (pre‐, circa‐, post‐PHV, or adults) and timing (early, on‐time, late maturers). Overall and specific injury burdens (days lost/player‐season) and rate ratios for comparisons between groups were calculated. Overall injury burden increased with advanced maturity status; pre‐PHV players had 3.2‐, 3.7‐, and 5.5‐times lower burden compared with circa‐PHV, post‐PHV, and adult players, respectively. Growth‐related injuries were more burdensome circa‐PHV, while muscle and joint/ligament injuries had a higher impact post‐PHV and in adults. Further, in the pre‐PHV period, late maturers showed lower burden of overall, growth‐related, anterior inferior iliac spine osteochondrosis, and knee joint/ligament injuries compared with on‐time maturers. In adult players, however, injuries were less burdensome for early maturers than on‐time and late maturers. In addition, joint/ligament injuries of adult late maturers were 4.5‐times more burdensome than those of early maturers. Therefore, monitoring maturity seems crucial to define each player's maturation profile and facilitate design of targeted injury prevention programmes. Highlights Injury burden is significantly lower in football players at pre‐peak height velocity (PHV). Growth‐related injuries are most burdensome circa‐PHV, while muscle and joint/ligament injuries are more burdensome post‐PHV and especially in adults. Before PHV, growth‐related and knee joint/ligament injuries have lower burden in players who mature late than those who mature on‐time. Adult late maturers have greater burden of overall and joint/ligament injuries than early maturers. Football academies should regularly assess the maturity status and timing of young football players, as the impact of injuries varies with maturation status and timing. Management of the maturity‐related injury risk profile, in combination with other relevant factors (training load, neuromuscular and biomechanical factors, physiotherapy, coaching, communication, psychosocial factors …), might help improve the success of player development programmes and protect the health of young football players.",
+      "url_pdf": "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf",
+      "url_oa": "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf"
+    },
+    {
+      "put_code": 237778026,
+      "title": "Multidimensional adaptive P-splines with application to neurons' activity studies",
+      "year": "2023",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1111/biom.13755",
+      "journal": "BIOMETRICS",
+      "url": "https://doi.org/10.1111/biom.13755",
+      "source": "Web of Science",
+      "authors": [
+        "María Xosé Rodríguez-Álvarez",
+        "María Durbán",
+        "Paul H.C. Eilers",
+        "admin",
+        "Francisco Gonzalez"
+      ],
+      "abstract": "The receptive field (RF) of a visual neuron is the region of the space that elicits neuronal responses. It can be mapped using different techniques that allow inferring its spatial and temporal properties. Raw RF maps (RFmaps) are usually noisy, making it difficult to obtain and study important features of the RF. A possible solution is to smooth them using P-splines. Yet, raw RFmaps are characterized by sharp transitions in both space and time. Their analysis thus asks for spatiotemporal adaptive P-spline models, where smoothness can be locally adapted to the data. However, the literature lacks proposals for adaptive P-splines in more than two dimensions. Furthermore, the extra flexibility afforded by adaptive P-spline models is obtained at the cost of a high computational burden, especially in a multidimensional setting. To fill these gaps, this work presents a novel anisotropic locally adaptive P-spline model in two (e.g., space) and three (space and time) dimensions. Estimation is based on the recently proposed SOP (Separation of Overlapping Precision matrices) method, which provides the speed we look for. Besides the spatiotemporal analysis of the neuronal activity data that motivated this work, the practical performance of the proposal is evaluated through simulations, and comparisons with alternative methods are reported.",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778019,
       "title": "Limited visual range in the Social Force Model: Effects on macroscopic and microscopic dynamics",
       "year": "2023",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.physa.2023.128461",
-      "journal": "Physica A: Statistical Mechanics and its Applications",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85146270704&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "PHYSICA A-STATISTICAL MECHANICS AND ITS APPLICATIONS",
+      "url": "https://doi.org/10.1016/j.physa.2023.128461",
+      "source": "Web of Science",
       "authors": [
         "Ander García",
         "Dariel Hernández-Delfin",
@@ -571,6 +658,61 @@
       "abstract": "",
       "url_pdf": "https://bird.bcamath.org/bitstream/20.500.11824/1538/1/Manuscript.pdf",
       "url_oa": "https://bird.bcamath.org/bitstream/20.500.11824/1538/1/Manuscript.pdf"
+    },
+    {
+      "put_code": 237778018,
+      "title": "Impact of outdoor air pollution on severity and mortality in COVID-19 pneumonia",
+      "year": "2023",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1016/j.scitotenv.2023.164877",
+      "journal": "SCIENCE OF THE TOTAL ENVIRONMENT",
+      "url": "https://doi.org/10.1016/j.scitotenv.2023.164877",
+      "source": "Web of Science",
+      "authors": [
+        "O. Bronte",
+        "F. García-García",
+        "admin",
+        "I. Urrutia",
+        "A. Uranga",
+        "M. Nieves",
+        "J. Martínez-Minaya",
+        "J.M. Quintana",
+        "I. Arostegui",
+        "R. Zalacain",
+        "L.A. Ruiz-Iturriaga",
+        "L. Serrano",
+        "R. Menéndez",
+        "R. Méndez",
+        "A. Torres",
+        "C. Cilloniz",
+        "P.P. España"
+      ],
+      "abstract": "",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778016,
+      "title": "Derivative curve estimation in longitudinal studies using P-splines",
+      "year": "2023",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1177/1471082x231178078",
+      "journal": "STATISTICAL MODELLING",
+      "url": "https://doi.org/10.1177/1471082x231178078",
+      "source": "Web of Science",
+      "authors": [
+        "María Alejandra Hernández",
+        "admin",
+        "María Xosé Rodríguez-álvarez",
+        "María Durbán"
+      ],
+      "abstract": "The estimation of curve derivatives is of interest in many disciplines. It allows the extraction of important characteristics to gain insight about the underlying process. In the context of longitudinal data, the derivative allows the description of biological features of the individuals or finding change regions of interest. Although there are several approaches to estimate subject-specific curves and their derivatives, there are still open problems due to the complicated nature of these time course processes. In this article, we illustrate the use of P-spline models to estimate derivatives in the context of longitudinal data. We also propose a new penalty acting at the population and the subject-specific levels to address under-smoothing and boundary problems in derivative estimation. The practical performance of the proposal is evaluated through simulations, and comparisons with an alternative method are reported. Finally, an application to longitudinal height measurements of 125 football players in a youth professional academy is presented, where the goal is to analyse their growth and maturity patterns over time.",
+      "url_pdf": "https://e-archivo.uc3m.es/bitstreams/28d41cf1-f61a-421e-b0bc-656b1b10a521/download",
+      "url_oa": "https://e-archivo.uc3m.es/bitstreams/28d41cf1-f61a-421e-b0bc-656b1b10a521/download"
     },
     {
       "put_code": 123934342,
@@ -618,28 +760,6 @@
       ],
       "abstract": "Epidemiological data are frequently recorded at coarse spatio-temporal resolutions to protect confidential information or to summarize it in a compact manner. However, the detailed patterns followed by the source data, which may be of interest to researchers and public health officials, are overlooked. We propose to use the penalized composite link model (Eilers PCH (2007)), combined with spatio-temporal P-splines methodology (Lee D.-J., Durban M (2011)) to estimate the underlying trend within data that have been aggregated not only in space, but also in time. Model estimation is carried out within a generalized linear mixed model framework, and sophisticated algorithms are used to speed up computations that otherwise would be unfeasible. The model is then used to analyze data obtained during the largest outbreak of Q-fever in the Netherlands.",
       "url_pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0263711&type=printable",
-      "url_oa": ""
-    },
-    {
-      "put_code": 131296614,
-      "title": "Multidimensional adaptive P-splines with application to neurons' activity studies",
-      "year": "2022",
-      "month": "01",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1111/biom.13755",
-      "journal": "Biometrics",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85140248032&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
-      "authors": [
-        "María Xosé Rodríguez-Álvarez",
-        "María Durbán",
-        "Paul H.C. Eilers",
-        "admin",
-        "Francisco Gonzalez"
-      ],
-      "abstract": "The receptive field (RF) of a visual neuron is the region of the space that elicits neuronal responses. It can be mapped using different techniques that allow inferring its spatial and temporal properties. Raw RF maps (RFmaps) are usually noisy, making it difficult to obtain and study important features of the RF. A possible solution is to smooth them using P-splines. Yet, raw RFmaps are characterized by sharp transitions in both space and time. Their analysis thus asks for spatiotemporal adaptive P-spline models, where smoothness can be locally adapted to the data. However, the literature lacks proposals for adaptive P-splines in more than two dimensions. Furthermore, the extra flexibility afforded by adaptive P-spline models is obtained at the cost of a high computational burden, especially in a multidimensional setting. To fill these gaps, this work presents a novel anisotropic locally adaptive P-spline model in two (e.g., space) and three (space and time) dimensions. Estimation is based on the recently proposed SOP (Separation of Overlapping Precision matrices) method, which provides the speed we look for. Besides the spatiotemporal analysis of the neuronal activity data that motivated this work, the practical performance of the proposal is evaluated through simulations, and comparisons with alternative methods are reported.",
-      "url_pdf": "",
       "url_oa": ""
     },
     {
@@ -712,44 +832,16 @@
       "url_oa": ""
     },
     {
-      "put_code": 131296621,
-      "title": "The burden of injuries according to maturity status and timing: A two-decade study with 110 growth curves in an elite football academy",
-      "year": "2021",
-      "month": "01",
-      "day": "01",
-      "type": "journal-article",
-      "doi": "10.1080/17461391.2021.2006316",
-      "journal": "European Journal of Sport Science",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85121559047&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
-      "authors": [
-        "Xabier Monasterio",
-        "Susana M. Gil",
-        "Iraia Bidaurrazaga‐Letona",
-        "Jose A. Lekue",
-        "Juan M. Santisteban",
-        "Gontzal Diaz‐Beitia",
-        "admin",
-        "Lore Zumeta‐Olaskoaga",
-        "Imanol Martin‐Garetxana",
-        "Eder Bikandi",
-        "Jon Larruskain"
-      ],
-      "abstract": "Injuries have a negative impact on the development of football players. Maturation is a potential risk factor for football injuries but available data on this topic provide limited evidence due to methodological shortcomings. The aim of this study was to describe the injury burden of male academy football players according to growth curve‐derived maturity status and timing. Injury and growth data were collected from 2000 to 2020. Longitudinal height records for 110 individual players were fitted with the Super‐Imposition by Translation and Rotation model to estimate age at peak height velocity (PHV). Players were clustered according to maturity status (pre‐, circa‐, post‐PHV, or adults) and timing (early, on‐time, late maturers). Overall and specific injury burdens (days lost/player‐season) and rate ratios for comparisons between groups were calculated. Overall injury burden increased with advanced maturity status; pre‐PHV players had 3.2‐, 3.7‐, and 5.5‐times lower burden compared with circa‐PHV, post‐PHV, and adult players, respectively. Growth‐related injuries were more burdensome circa‐PHV, while muscle and joint/ligament injuries had a higher impact post‐PHV and in adults. Further, in the pre‐PHV period, late maturers showed lower burden of overall, growth‐related, anterior inferior iliac spine osteochondrosis, and knee joint/ligament injuries compared with on‐time maturers. In adult players, however, injuries were less burdensome for early maturers than on‐time and late maturers. In addition, joint/ligament injuries of adult late maturers were 4.5‐times more burdensome than those of early maturers. Therefore, monitoring maturity seems crucial to define each player's maturation profile and facilitate design of targeted injury prevention programmes. Highlights Injury burden is significantly lower in football players at pre‐peak height velocity (PHV). Growth‐related injuries are most burdensome circa‐PHV, while muscle and joint/ligament injuries are more burdensome post‐PHV and especially in adults. Before PHV, growth‐related and knee joint/ligament injuries have lower burden in players who mature late than those who mature on‐time. Adult late maturers have greater burden of overall and joint/ligament injuries than early maturers. Football academies should regularly assess the maturity status and timing of young football players, as the impact of injuries varies with maturation status and timing. Management of the maturity‐related injury risk profile, in combination with other relevant factors (training load, neuromuscular and biomechanical factors, physiotherapy, coaching, communication, psychosocial factors …), might help improve the success of player development programmes and protect the health of young football players.",
-      "url_pdf": "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf",
-      "url_oa": "https://addi.ehu.eus/bitstream/10810/78238/3/Corrected%20manuscript%20with%20author%20details_TEJS-2021-0977%20_13_10_2021.pdf"
-    },
-    {
-      "put_code": 131296615,
+      "put_code": 237778032,
       "title": "A general framework for prediction in penalized regression",
       "year": "2021",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1177/1471082x19896867",
-      "journal": "Statistical Modelling",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85081567860&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "STATISTICAL MODELLING",
+      "url": "https://doi.org/10.1177/1471082x19896867",
+      "source": "Web of Science",
       "authors": [
         "Alba Carballo",
         "Maria Durban",
@@ -758,41 +850,37 @@
       ],
       "abstract": "There are two main approaches to carrying out prediction in the context of penalized regression: with low-rank basis and penalties or through the smooth mixed models. In this article, we give further insight in the case of P-splines showing the influence of the penalty on the prediction. In the context of mixed models, we can connect the new predicted values to the observed values through a joint normal distribution, which allows us to compute prediction intervals. In this work, we propose an alternative approach, called the extended mixed model approach, that allows us to fit and predict data simultaneously. The methodology is illustrated with two real datasets, one of them on aboveground biomass and the other on monthly sulphur dioxide ([Formula: see text]) levels in a selection of monitoring sites in Europe.",
       "url_pdf": "",
-      "url_oa": "http://hdl.handle.net/10016/24607"
+      "url_oa": "http://hdl.handle.net/10016/32234"
     },
     {
-      "put_code": 131296604,
-      "title": "Multidimensional adaptive penalised splines with application to neurons’ activity studies",
+      "put_code": 237778022,
+      "title": "Multidimensional Adaptive Penalised Splines with Application to Neurons' Activity Studies",
       "year": "2020",
       "month": "01",
       "day": "01",
-      "type": "other",
+      "type": "journal-article",
       "doi": "",
-      "journal": "arXiv",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85098428060&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "Arxiv",
+      "url": "",
+      "source": "Web of Science",
       "authors": [
-        "María Xosé Rodríguez-Álvarez",
-        "María Durbán",
-        "Paul H.C. Eilers",
-        "admin",
-        "Francisco Gonzalez"
+        "admin"
       ],
       "abstract": "",
       "url_pdf": "",
       "url_oa": ""
     },
     {
-      "put_code": 131296617,
-      "title": "Modelling species presence–absence in the ecological niche theory framework using shape-constrained generalized additive models",
+      "put_code": 237778033,
+      "title": "Modelling species presence-absence in the ecological niche theory framework using shape-constrained generalized additive models",
       "year": "2020",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.ecolmodel.2019.108926",
-      "journal": "Ecological Modelling",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85077684545&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "ECOLOGICAL MODELLING",
+      "url": "https://doi.org/10.1016/j.ecolmodel.2019.108926",
+      "source": "Web of Science",
       "authors": [
         "L. Citores",
         "L. Ibaibarriaga",
@@ -806,16 +894,16 @@
       "url_oa": "http://hdl.handle.net/20.500.11824/1067"
     },
     {
-      "put_code": 131296609,
-      "title": "High PD-1/PD-L1 checkpoint interaction infers tumor selection and therapeutic sensitivity to anti-PD-1/PD-L1 treatment",
+      "put_code": 237778031,
+      "title": "High PD-1/PD-L1 Checkpoint Interaction Infers Tumor Selection and Therapeutic Sensitivity to Anti-PD-1/PD-L1 Treatment",
       "year": "2020",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1158/0008-5472.can-20-1117",
-      "journal": "Cancer Research",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85091024073&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "CANCER RESEARCH",
+      "url": "https://doi.org/10.1158/0008-5472.can-20-1117",
+      "source": "Web of Science",
       "authors": [
         "Lissete Sánchez-Magraner",
         "James Miles",
@@ -840,16 +928,16 @@
       "url_oa": "https://researchportal.bath.ac.uk/en/publications/adef7fc5-259e-4a06-967f-e898439dda0b"
     },
     {
-      "put_code": 131296622,
+      "put_code": 237778034,
       "title": "Bayesian hierarchical modelling of growth curve derivatives via sequences of quotient differences",
       "year": "2020",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1111/rssc.12399",
-      "journal": "Journal of the Royal Statistical Society. Series C: Applied Statistics",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85079065499&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "JOURNAL OF THE ROYAL STATISTICAL SOCIETY SERIES C-APPLIED STATISTICS",
+      "url": "https://doi.org/10.1111/rssc.12399",
+      "source": "Web of Science",
       "authors": [
         "Garritt L. Page",
         "María Xosé Rodríguez-Álvarez",
@@ -857,7 +945,7 @@
       ],
       "abstract": "Growth curve studies are typically conducted to evaluate differences between group or treatment-specific curves. Most analyses focus solely on the growth curves, but it has been argued that the derivative of growth curves can highlight differences between groups that may be masked when considering the raw curves only. Motivated by the desire to estimate derivative curves hierarchically, we introduce a new sequence of quotient differences (empirical derivatives) which, among other things, are well behaved near the boundaries compared with other sequences in the literature. Using the sequence of quotient differences, we develop a Bayesian method to estimate curve derivatives in a multilevel setting (a common scenario in growth studies) and show how the method can be used to estimate individual and group derivative curves and to make comparisons. We apply the new methodology to data collected from a study conducted to explore the effect that radiation-based therapies have on growth in female children diagnosed with acute lymphoblastic leukaemia.",
       "url_pdf": "",
-      "url_oa": "http://hdl.handle.net/20.500.11824/1097"
+      "url_oa": ""
     },
     {
       "put_code": 51105946,
@@ -880,16 +968,16 @@
       "url_oa": "https://bird.bcamath.org/bitstream/handle/20.500.11824/903/Najera%20et%20al%20(2018)%20-%20Biometrical%20Journal.pdf?sequence=1"
     },
     {
-      "put_code": 47645338,
+      "put_code": 237778035,
       "title": "On the estimation of variance parameters in non-standard generalised linear mixed models: application to penalised smoothing",
       "year": "2019",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1007/s11222-018-9818-2",
-      "journal": "Statistics and Computing",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85048363589&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "STATISTICS AND COMPUTING",
+      "url": "https://doi.org/10.1007/s11222-018-9818-2",
+      "source": "Web of Science",
       "authors": [
         "María Xosé Rodríguez-Álvarez",
         "Maria Durban",
@@ -901,16 +989,16 @@
       "url_oa": "http://hdl.handle.net/20.500.11824/762"
     },
     {
-      "put_code": 47645339,
+      "put_code": 237778037,
       "title": "Comparison of beta-binomial regression model approaches to analyze health-related quality of life data",
       "year": "2018",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1177/0962280217690413",
-      "journal": "Statistical Methods in Medical Research",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85043715387&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "STATISTICAL METHODS IN MEDICAL RESEARCH",
+      "url": "https://doi.org/10.1177/0962280217690413",
+      "source": "Web of Science",
       "authors": [
         "Josu Najera-Zuloaga",
         "admin",
@@ -945,16 +1033,40 @@
       "url_oa": "http://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/1691/2224"
     },
     {
-      "put_code": 131296616,
+      "put_code": 237778039,
+      "title": "Transmission electron microscopy studies of structural degradation behavior of LiNi<sub>0.6</sub>Co<sub>0.2</sub>Mn<sub>0.2</sub>O<sub>2</sub> cathode materials",
+      "year": "2017",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.1007/s10853-017-1080-z",
+      "journal": "JOURNAL OF MATERIALS SCIENCE",
+      "url": "https://doi.org/10.1007/s10853-017-1080-z",
+      "source": "Web of Science",
+      "authors": [
+        "Han-Sol Yun",
+        "Sang-Hyuk Lee",
+        "Nam-Hee Cho",
+        "admin",
+        "Hye-Lim Jeon",
+        "Sin-Young Park",
+        "Wang-Mo Jeong"
+      ],
+      "abstract": "",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778038,
       "title": "Time resolved amplified FRET identifies protein kinase B activation state as a marker for poor prognosis in clear cell renal cell carcinoma",
       "year": "2017",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.bbacli.2017.10.002",
-      "journal": "BBA Clinical",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85032681350&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "BBA CLINICAL",
+      "url": "https://doi.org/10.1016/j.bbacli.2017.10.002",
+      "source": "Web of Science",
       "authors": [
         "James Miles",
         "Christopher J. Applebee",
@@ -972,16 +1084,16 @@
       "url_oa": "https://www.sciencedirect.com/science/article/pii/S2214647417300363/pdf"
     },
     {
-      "put_code": 131296619,
+      "put_code": 237778044,
       "title": "Smooth additive mixed models for predicting aboveground biomass",
       "year": "2017",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1007/s13253-016-0271-4",
-      "journal": "Journal of Agricultural, Biological, and Environmental Statistics",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85002262382&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "JOURNAL OF AGRICULTURAL BIOLOGICAL AND ENVIRONMENTAL STATISTICS",
+      "url": "https://doi.org/10.1007/s13253-016-0271-4",
+      "source": "Web of Science",
       "authors": [
         "Mariola Sánchez-González",
         "María Durbán",
@@ -994,16 +1106,16 @@
       "url_oa": "http://hdl.handle.net/20.500.11824/326"
     },
     {
-      "put_code": 131296620,
+      "put_code": 237778040,
       "title": "Predicting pregnancy outcomes using longitudinal information: a penalized splines mixed-effects model approach",
       "year": "2017",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1002/sim.7256",
-      "journal": "Statistics in Medicine",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85013413865&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "STATISTICS IN MEDICINE",
+      "url": "https://doi.org/10.1002/sim.7256",
+      "source": "Web of Science",
       "authors": [
         "Rolando De la Cruz",
         "Claudio Fuentes",
@@ -1012,20 +1124,20 @@
         "Ana Arribas-Gil"
       ],
       "abstract": "We propose a semiparametric nonlinear mixed-effects model (SNMM) using penalized splines to classify longitudinal data and improve the prediction of a binary outcome. The work is motivated by a study in which different hormone levels were measured during the early stages of pregnancy, and the challenge is using this information to predict normal versus abnormal pregnancy outcomes. The aim of this paper is to compare models and estimation strategies on the basis of alternative formulations of SNMMs depending on the characteristics of the data set under consideration. For our motivating example, we address the classification problem using a particular case of the SNMM in which the parameter space has a finite dimensional component (fixed effects and variance components) and an infinite dimensional component (unknown function) that need to be estimated. The nonparametric component of the model is estimated using penalized splines. For the parametric component, we compare the advantages of using random effects versus direct modeling of the correlation structure of the errors. Numerical studies show that our approach improves over other existing methods for the analysis of this type of data. Furthermore, the results obtained using our method support the idea that explicit modeling of the serial correlation of the error term improves the prediction accuracy with respect to a model with random effects, but independent errors. Copyright © 2017 John Wiley & Sons, Ltd.",
-      "url_pdf": "",
-      "url_oa": "http://hdl.handle.net/20.500.11824/361"
+      "url_pdf": "https://e-archivo.uc3m.es/bitstreams/9dd4b9d1-0b7b-4176-96fd-fafbd99058e6/download",
+      "url_oa": "https://e-archivo.uc3m.es/bitstreams/9dd4b9d1-0b7b-4176-96fd-fafbd99058e6/download"
     },
     {
-      "put_code": 27198130,
+      "put_code": 237778045,
       "title": "Penalized composite link models for aggregated spatial count data: A mixed model approach",
       "year": "2016",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.spasta.2016.06.007",
-      "journal": "Spatial Statistics",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84978975429&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "SPATIAL STATISTICS",
+      "url": "https://doi.org/10.1016/j.spasta.2016.06.007",
+      "source": "Web of Science",
       "authors": [
         "Diego Ayma",
         "María Durbán",
@@ -1037,16 +1149,16 @@
       "url_oa": "http://hdl.handle.net/20.500.11824/286"
     },
     {
-      "put_code": 27198126,
+      "put_code": 237778048,
       "title": "Spatio-temporal functional data analysis for wireless sensor networks data",
       "year": "2015",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1002/env.2344",
-      "journal": "Environmetrics",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84942826385&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "ENVIRONMETRICS",
+      "url": "https://doi.org/10.1002/env.2344",
+      "source": "Web of Science",
       "authors": [
         "admin",
         "Z. Zhu",
@@ -1057,35 +1169,35 @@
       "url_oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493908/pdf/nihms699181.pdf"
     },
     {
-      "put_code": 27198127,
-      "title": "Flexible geostatistical modeling and risk assessment analysis of lead concentration levels of residential soil in the Coeur D’Alene River Basin",
+      "put_code": 237778046,
+      "title": "Flexible geostatistical modeling and risk assessment analysis of lead concentration levels of residential soil in the Coeur D'Alene River Basin",
       "year": "2015",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1007/s10651-015-0310-2",
-      "journal": "Environmental and Ecological Statistics",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84952299747&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "ENVIRONMENTAL AND ECOLOGICAL STATISTICS",
+      "url": "https://doi.org/10.1007/s10651-015-0310-2",
+      "source": "Web of Science",
       "authors": [
         "admin",
         "Peter Toscas"
       ],
       "abstract": "",
       "url_pdf": "",
-      "url_oa": "http://hdl.handle.net/20.500.11824/119"
+      "url_oa": ""
     },
     {
-      "put_code": 27198124,
+      "put_code": 237778047,
       "title": "Fast smoothing parameter separation in multidimensional generalized P-splines: the SAP algorithm",
       "year": "2015",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1007/s11222-014-9464-2",
-      "journal": "Statistics and Computing",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84938419708&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "STATISTICS AND COMPUTING",
+      "url": "https://doi.org/10.1007/s11222-014-9464-2",
+      "source": "Web of Science",
       "authors": [
         "María Xosé Rodríguez-Álvarez",
         "admin",
@@ -1095,19 +1207,19 @@
       ],
       "abstract": "",
       "url_pdf": "",
-      "url_oa": "http://hdl.handle.net/20.500.11824/117"
+      "url_oa": ""
     },
     {
-      "put_code": 27198125,
-      "title": "Efficient two-dimensional smoothing with P-spline ANOVA mixed models and nested bases",
+      "put_code": 237778051,
+      "title": "Efficient two-dimensional smoothing with <i>P</i>-spline ANOVA mixed models and nested bases",
       "year": "2013",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.csda.2012.11.013",
-      "journal": "Computational Statistics and Data Analysis",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84885020838&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "COMPUTATIONAL STATISTICS & DATA ANALYSIS",
+      "url": "https://doi.org/10.1016/j.csda.2012.11.013",
+      "source": "Web of Science",
       "authors": [
         "admin",
         "María Durbán",
@@ -1140,16 +1252,16 @@
       "url_oa": ""
     },
     {
-      "put_code": 27198128,
-      "title": "P-spline ANOVA-type interaction models for spatio-temporal smoothing",
+      "put_code": 237778052,
+      "title": "<i>P</i>-spline ANOVA-type interaction models for spatio-temporal smoothing",
       "year": "2011",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1177/1471082x1001100104",
-      "journal": "Statistical Modelling",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-78651387624&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "STATISTICAL MODELLING",
+      "url": "https://doi.org/10.1177/1471082x1001100104",
+      "source": "Web of Science",
       "authors": [
         "admin",
         "María Durbán"
@@ -1159,16 +1271,38 @@
       "url_oa": "http://hdl.handle.net/10016/4351"
     },
     {
-      "put_code": 27198129,
+      "put_code": 237778049,
+      "title": "Study of the Electrochemical Properties of Li<sub>4</sub>Ti<sub>5</sub>O<sub>12</sub> Doped with Ba and Sr Anodes for Lithium-Ion Secondary Batteries",
+      "year": "2010",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.4191/kcers.2010.47.6.638",
+      "journal": "JOURNAL OF THE KOREAN CERAMIC SOCIETY",
+      "url": "https://doi.org/10.4191/kcers.2010.47.6.638",
+      "source": "Web of Science",
+      "authors": [
+        "Byung-Hyun Choi",
+        "admin",
+        "Mi-Jung Ji",
+        "Young-Jin Kwon",
+        "Sung-Tae Park"
+      ],
+      "abstract": "The spinel material $Li_4Ti_5O_{12}$ has attracted considerable attention as an anode electrode material for many battery applications owing to its light weight and high energy density. However, the real capacity of $Li_4Ti_5O_{12}$ powder as determined by the solid-state method is lower than the ideal capacity. In this study, we investigated the effect of the dopants in M-doped spinel $Ba_xLi_{4-2x}Ti_5O_{12}$ (x=0.005, 0.05, 0.1) powders prepared by the solid-state reaction method and used as the anode material in lithiumion batteries. The results confirmed the effect of the Ba and Sr dopants on the powder properties of the spinel $Li_4Ti_5O_{12}$ , which exhibited a pure spinel structure without any secondary phase in its XRD pattern. Moreover, the electrochemical properties of the spinel M-LTO materials were investigated using a half cell. The electrochemical data show that cells with anodes made of undoped $Li_4Ti_5O_{12}$ and Ba- and Sr-doped $Li_4Ti_5O_{12}$ have discharge capacities of 97, 130, and 112 mAh/g, respectively, at the first cycle. Moreover, the Ba- and Sr-doped spinel $Li_4Ti_5O_{12}$ demonstrated good properties in the mid-voltage range at 1.55 V, showing stable cyclic voltammogram properties which surpassed those of the same material without Ba or Sr at 1 C after 100 cycles.",
+      "url_pdf": "",
+      "url_oa": ""
+    },
+    {
+      "put_code": 237778053,
       "title": "Smooth-CAR mixed models for spatial count data",
       "year": "2009",
       "month": "01",
       "day": "01",
       "type": "journal-article",
       "doi": "10.1016/j.csda.2008.07.025",
-      "journal": "Computational Statistics and Data Analysis",
-      "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-62849097075&partnerID=MN8TOARS",
-      "source": "Scopus - Elsevier",
+      "journal": "COMPUTATIONAL STATISTICS & DATA ANALYSIS",
+      "url": "https://doi.org/10.1016/j.csda.2008.07.025",
+      "source": "Web of Science",
       "authors": [
         "admin",
         "María Durbán"
@@ -1176,6 +1310,29 @@
       "abstract": "",
       "url_pdf": "",
       "url_oa": "http://hdl.handle.net/10016/3203"
+    },
+    {
+      "put_code": 237778050,
+      "title": "Effect of MgB<sub>6</sub> Addition on Synthesis of Hexagonal Boron Nitride",
+      "year": "2009",
+      "month": "01",
+      "day": "01",
+      "type": "journal-article",
+      "doi": "10.4191/kcers.2009.46.1.053",
+      "journal": "JOURNAL OF THE KOREAN CERAMIC SOCIETY",
+      "url": "https://doi.org/10.4191/kcers.2009.46.1.053",
+      "source": "Web of Science",
+      "authors": [
+        "admin",
+        "Mi-Jung Jee",
+        "Byung-Hyun Choi",
+        "Mi-Jai Lee",
+        "Nam-Hee Cho",
+        "Mi-Sun Cha"
+      ],
+      "abstract": "The h-BN powder was synthesized by amorphous $B_2O_3$ and activated carbon at $1550^{circ}C$ in nitrogen atmosphere, whose properties were examined according to $MgB_6$ addition. Amount of $MgB_6$ addition was varied in the range of $0{sim}$10;wt% of the initial mixture. It was observed that $MgB_6$ addition led to an increase in the amount and the grain size of h-BN and decrease in the amount of $B_4C$ forming. When $MgB_6$ added 5 wt%, the amount and crystallinity of h-BN increased as the holding time at the synthesis temperature was prolonged. It was also confirmed that the regularity of three-dimensional ordering of h-BN increases.",
+      "url_pdf": "",
+      "url_oa": ""
     }
   ]
 }
